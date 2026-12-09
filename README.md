@@ -4,8 +4,6 @@
 
 MAILGUARD is a Python CLI prototype for security learners and administrators. It inspects public DNS email-authentication configuration and analyzes DMARC aggregate XML reports to surface evidence-based findings. It does not send email, modify DNS, block messages, or claim that an unknown sender is malicious.
 
-> Status: final project snapshot (v0.5.0). Feature development for this handoff is complete. MAILGUARD remains an educational CLI prototype for DNS posture checks and offline DMARC aggregate-report analysis; it is not a complete SPF evaluator, mail gateway, or real-time anti-spam product.
-
 ## Features
 
 - Inspect SPF and DMARC TXT records and MX records for a domain.
