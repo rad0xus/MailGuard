@@ -1,0 +1,14 @@
+{
+  "authorized_sources": [
+    {
+      "ip": "203.0.113.10",
+      "owner": "Example messaging team",
+      "service": "Sample fixture sender"
+    },
+    {
+      "ip": "2001:db8::25",
+      "owner": "Infrastructure",
+      "service": "Outbound mail gateway"
+    }
+  ]
+}
