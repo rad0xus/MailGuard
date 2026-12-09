@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/152f687a-f5a1-4f51-9830-e935dbadb515
+
+
 # MAILGUARD
 
 **Defensive email-authentication posture assessment and DMARC aggregate-report analysis.**
